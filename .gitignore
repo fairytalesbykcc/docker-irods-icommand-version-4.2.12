@@ -6,3 +6,6 @@ CMakeLists.txt.user
 *.wpr
 *.wpu
 .spyproject
+CMakeLists.txt
+build/
+build_docker/
